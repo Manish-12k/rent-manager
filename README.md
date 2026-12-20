@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏢 Rent Manager - Property Management Dashboard
 
-## Getting Started
+A modern, full-stack Next.js 15 web application designed for property owners to manage rental units, tenants, lease tracking, payments, and maintenance requests.
 
-First, run the development server:
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FManish-12k%2Frent-manager)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- 🏢 **Unit Inventory**: Manages **9 Single Rooms** (@ ₹3,800/mo) and **3 1BHK Units** (@ ₹6,500/mo).
+- 📊 **Financial Dashboard**: Calculates total monthly potential, collected rent, pending dues, and current occupancy rates.
+- 👥 **Tenant Management**: Assign tenants, track check-in dates, security deposits, and contact info.
+- 💳 **Payments Ledger**: Record partial or full rent payments with status tags (Paid, Pending, Overdue).
+- 🛠️ **Maintenance Tracker**: Log repair requests, severity status (Low, Medium, High), and resolution progress.
+- 🌙 **Modern Dark Theme**: Styled with Tailwind CSS and Lucide React icons.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🚀 Quick Deploy to Vercel
 
-To learn more about Next.js, take a look at the following resources:
+Click the button below to deploy this application to Vercel in 1 click:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FManish-12k%2Frent-manager)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 💻 Local Development Setup
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Manish-12k/rent-manager.git
+   cd rent-manager
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser:** Navigate to `http://localhost:3000`
+
+---
+
+## 🛠️ Built With
+
+- **Framework:** [Next.js 15 (App Router)](https://nextjs.org/)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
